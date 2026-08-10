@@ -1,5 +1,5 @@
 # 💫 About Me:
-Expert at using Claude Code and Cursor to gaslight recruiters that I'm actually a dev
+Expert at using LLM harnesses to gaslight recruiters that I'm actually a dev
 
 
 ## 🌐 Socials:
