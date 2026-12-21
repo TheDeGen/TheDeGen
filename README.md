@@ -3,20 +3,22 @@
   <img src="./assets/orbit.svg" width="100%" alt="TheDeGen — a Swiss satellite in orbit">
 </picture>
 
-I'm **Nick**. I work on DeFi at [Clearstar](https://x.com/ClearstarLabs) and [512m](https://512m.io/). Here’s what I’ve been trying to figure out with Python.
+I'm **Nick**. I make browser games about questionable research practices. I also do research.
 
-**[Who just put $10k on a long shot?](https://github.com/TheDeGen/monitor_bot)**  
-I built a Telegram bot that flags big Polymarket bets from new wallets. It also watches for sudden moves in Pendle yields.
+**[Goblinware](https://goblinware.io/)**  
+Fake your way to a Nobel Prize in [Retraction](https://retraction.goblinware.io/) or take a crooked startup public in [Restatement](https://restatement.goblinware.io/). Short on time? Try [today’s puzzle](https://daily.goblinware.io/cherry-pick/).
+
+**[My master’s thesis](https://github.com/TheDeGen/DL_covariance_forecasting)**  
+A neural network sees a covariance matrix as an image. What happens if you rearrange the pixels? I tested whether putting similar assets next to each other improved the forecast.
 
 <details>
-<summary>A week-old wallet buys 80,000 shares at 12¢. Does my phone buzz?</summary>
+<summary>Did it work?</summary>
 
-**No.** That’s $9,600. The [filter](https://github.com/TheDeGen/monitor_bot/blob/main/src/monitors/polymarket.py) checks dollars spent, so the trade falls $400 short. At 13¢ a share, the same order clears the $10,000 threshold.
+The [patterns got clearer](https://github.com/TheDeGen/DL_covariance_forecasting/blob/main/presentation/figures/quasidiag_heatmap_grid.png). Across 66 runs, I couldn’t reliably tell the two layouts apart by forecast accuracy.
 
 </details>
 
-**[Can German headlines predict tomorrow’s power prices?](https://github.com/TheDeGen/ZHAW_Research_Project)**  
-I tested whether news helps a model forecast the next day’s price moves better than price and demand data alone.
+[![Weekly commit history and total contributions over the past 52 weeks](./assets/activity.svg)](./assets/activity.svg)
 
 <details>
 <summary><b>For recruiters only</b></summary>
