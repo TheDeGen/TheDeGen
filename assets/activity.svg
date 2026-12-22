@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="200" viewBox="0 0 1080 200" role="img" aria-labelledby="title desc">
-<title id="title">52 weeks on GitHub · 199 commit contributions · 1,855 total contributions</title>
+<title id="title">52 weeks on GitHub · 199 commit contributions · 1,911 total contributions</title>
 <desc id="desc">Weekly counts, including the current partial week. Each chart has its own square-root scale. Left shows GitHub commit contributions. Right includes all contributions visible on the public calendar.</desc>
 <rect width="1080" height="200" rx="15" fill="#141311"/>
 <path d="M540 24V151" stroke="#ffedca" stroke-opacity=".25"/>
@@ -60,7 +60,7 @@
 <rect x="459" y="127.22" width="6.8" height="17.78" rx="1.5"><title>Week of 21 DEC · 4 commits</title></rect>
   </g>
 <g transform="translate(575 0)" fill="#ffedca">
-  <text y="45" font-family="Arial,sans-serif" font-weight="700" font-size="37">1,855<tspan dx="15" fill="#ffedca" font-family="monospace" font-weight="400" font-size="22" letter-spacing="1">TOTAL CONTRIBUTIONS</tspan></text>
+  <text y="45" font-family="Arial,sans-serif" font-weight="700" font-size="37">1,911<tspan dx="15" fill="#ffedca" font-family="monospace" font-weight="400" font-size="22" letter-spacing="1">TOTAL CONTRIBUTIONS</tspan></text>
   <path d="M0 146H466M0 67H466" fill="none" stroke="#ffedca" stroke-opacity=".25" stroke-dasharray="2 5"/>
   <rect x="0" y="134.98" width="6.8" height="10.02" rx="1.5"><title>Week of 29 DEC · 13 total contributions</title></rect>
 <rect x="9" y="141.07" width="6.8" height="3.93" rx="1.5"><title>Week of 5 JAN · 2 total contributions</title></rect>
@@ -112,8 +112,8 @@
 <rect x="423" y="68" width="6.8" height="77" rx="1.5"><title>Week of 23 NOV · 767 total contributions</title></rect>
 <rect x="432" y="113.42" width="6.8" height="31.58" rx="1.5"><title>Week of 30 NOV · 129 total contributions</title></rect>
 <rect x="441" y="118.03999999999999" width="6.8" height="26.96" rx="1.5"><title>Week of 7 DEC · 94 total contributions</title></rect>
-<rect x="450" y="123.46000000000001" width="6.8" height="21.54" rx="1.5"><title>Week of 14 DEC · 60 total contributions</title></rect>
-<rect x="459" y="138.78" width="6.8" height="6.22" rx="1.5"><title>Week of 21 DEC · 5 total contributions</title></rect>
+<rect x="450" y="116.37" width="6.8" height="28.63" rx="1.5"><title>Week of 14 DEC · 106 total contributions</title></rect>
+<rect x="459" y="134.23" width="6.8" height="10.77" rx="1.5"><title>Week of 21 DEC · 15 total contributions</title></rect>
   </g>
 <g fill="#ffedca" font-size="18" font-family="monospace" letter-spacing="1">
 <text x="38" y="180">52 WEEKS FROM 29 DEC 2025</text>
